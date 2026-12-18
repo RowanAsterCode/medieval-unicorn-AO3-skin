@@ -467,7 +467,7 @@ fieldset.warnings {
 }
 
 .news.admin.home {
-  background: url("https://64.media.tumblr.com/9dfe1c6f5dfad5658e26901c82be30fd/28df75b586705f4b-5d/s400x600/cb1443024c061c6dd50795d942ace989e82cedb6.png");
+  background: url("https://64.media.tumblr.com/6ff8bf888ed31668899e77afc3ada0d0/ec697402ca5676c8-ca/s1280x1920/ff7f33b86f549f4346862321ee82f5eeb36325e0.png");
   background-position-x: right;
   background-position-y: 400px;
   background-repeat: no-repeat;
@@ -481,7 +481,7 @@ fieldset.warnings {
 
 #main.system.docs.about.region {
   margin-top: 2em;
-  background: url("https://64.media.tumblr.com/7971c0560aa8d5da25924be32dab7eee/28df75b586705f4b-23/s1280x1920/128ab3ced9e8cc437bbaee73f1013a279866dcd8.png");
+  background: url("https://64.media.tumblr.com/92890fdd184cc759bfbdd53703f3f090/c998b0fc28e9c267-90/s1280x1920/4a1ca304f29532ecbd60e9d07ab6fd9f0306437a.png");
   background-size: 60%;
   background-repeat: no-repeat;
   background-position-x: center;
@@ -515,7 +515,7 @@ fieldset.warnings {
 .profile-show.dashboard.region dl.meta {
   border: none;
   box-shadow: none;
-  background: url("https://64.media.tumblr.com/f86815894a9b322f18d7754fa98b18df/7fa12c05ca858dab-b1/s1280x1920/83e752cf5bc9512c39a0877605cd41cff9caceda.png");
+  background: url("https://64.media.tumblr.com/a4d8f5595eda439fbb6d3e6b97e0be29/365bb192407d393b-4f/s250x400/ee379ebf2ac40793cee36ac1dd4a57f7c24e3531.png");
   background-position-x: right;
   background-size: contain;
   background-repeat: no-repeat;
@@ -528,7 +528,7 @@ fieldset.warnings {
 .works-show.region div.wrapper {
   border: none;
   box-shadow: none;
-  background: url("https://64.media.tumblr.com/6fdc92a6e98b450d03f65bb1538acb0e/7fa12c05ca858dab-83/s500x750/86dae0593b29adb575c45a9a2cbfb7c763a6d8bb.png");
+  background: url("https://64.media.tumblr.com/46551489c4cfc3ee727cedab0b121d16/ec697402ca5676c8-88/s640x960/cc0811ee8072ec4e077cf5f43244653ba7c6dd2d.png");
   background-position-x: right;
   background-position-y: top;
   background-size: 30%;
@@ -639,7 +639,7 @@ dl.index dd,
 }
 
 dl.statistics.meta.group {
-  background: url("https://64.media.tumblr.com/eb17f6916f329d206e7c83c2a5c43f98/2ff582fea26b7b91-67/s500x750/03d0c6c520cd38847fc13d8ac20157c9c8229f79.png");
+  background: url("https://64.media.tumblr.com/091589ac03236efcde7595b674a8c1e2/c998b0fc28e9c267-49/s250x400/c93de7e2c8a15cb28c77e0cc2a0781a29651d8b1.png");
   background-position-x: right;
   background-position-y: bottom;
   background-repeat: no-repeat;
@@ -727,7 +727,7 @@ ul.tags li.warnings:first-child:before {
 }
 
 .admin.userstuff ul:nth-of-type(1) {
-  background: url("https://64.media.tumblr.com/b2ceca88711e2d99c0dcff84e1fea1ad/2ff582fea26b7b91-24/s500x750/682a1c838b122f6bad55dbd4095d53a1eeb33fde.png");
+  background: url("https://64.media.tumblr.com/96b48f6ac2604a240c89bc60b722f98c/1433c6fff5f935a0-2a/s250x400/cb715db6d222f5961f2e88aec014f5d93522b912.png");
   background-position-x: right;
   background-position-y: bottom;
   background-size: 150px 193px;
